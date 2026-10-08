@@ -20,8 +20,10 @@
 ### Class to Image & Text to Image <a id="class-text-image"></a>
 | **Title** | **Venue** |  **Links** |
 |:--------|:--------:|:--------:|
+| Iris-3B: Going Beyond the Latent with Pixel-Space Diffusion Training, Conversion and Fine-Tuning | arXiv 2026 | [Paper](https://arxiv.org/abs/2610.09450)\|[Code](https://github.com/speridlabs/iris-3b)|
+| Just Align $\bm{x}$: Aligning Predictions, Not Representations | arXiv 2026 | [Paper](https://arxiv.org/abs/2610.00600)\|Code|
 | Adversarial Training for Pixel Diffusion | arXiv 2026 | [Paper](https://arxiv.org/abs/2609.38170)\|Code|
-| Persistence Forcing: Exploiting Feature Specialization in Pixel-Space Diffusion | arXiv 2026 | [Paper](https://arxiv.org/abs/2609.38156)\|Code|
+| DMA^2: Pixel-space Distribution Matching with Adversarial and Anchor Losses | arXiv 2026 | [Paper](https://arxiv.org/abs/2609.38156)\|Code|
 | Persistence Forcing: Exploiting Feature Specialization in Pixel-Space Diffusion | arXiv 2026 | [Paper](https://arxiv.org/abs/2609.36014)\|[Code](https://github.com/ChongWang1024/PerF)|
 | Residual-Stream Burden Shapes Representation Learning in Diffusion Transformers | arXiv 2026 | [Paper](https://arxiv.org/abs/2609.33895)\|Code|
 | RepFlow: Reciprocal Supervision Improves Generation and Representation in Flow Models | arXiv 2026 | [Paper](https://arxiv.org/abs/2609.33217)\|Code|
@@ -69,6 +71,7 @@
 ### Image to Image
 | **Title** | **Venue** |  **Links** |
 |:--------|:--------:|:--------:|
+| EagleDepth: Efficient Fine-Grained Depth Estimation via Pixel Diffusion Decoder | arXiv 2026 | [Paper](https://arxiv.org/abs/2610.04554)\|[Code](https://github.com/SJTU-ViSYS-team/EagleDepth) |
 | Efficient and High-Quality Depth Estimation via Pixel-Space Diffusion with Linear Attention | arXiv 2026 | [Paper](https://arxiv.org/abs/2608.30129)\|[Code](https://github.com/VISION-SJTU/Lapis) |
 | PixRestore: Unified Image Restoration via Pixel Diffusion Transformer | arXiv 2026 | [Paper](https://arxiv.org/abs/2608.16793)\|[Code](https://github.com/csslc/PixRestore) |
 | PXDepth: Pixel-Space Modeling for Structure Preserving Monocular Depth Estimation | arXiv 2026 | [Paper](https://arxiv.org/abs/2608.16984)\|[Code](https://github.com/yuanzhy29/PXDepth) |
